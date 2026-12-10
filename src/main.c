@@ -16,7 +16,7 @@ char esc_clrline[16] = "\x1b[2K";
 char esc_goup[16] = "\x1b[1A";
 
 #ifndef DEFAULT_IP
-    #define DEFAULT_IP "::FFFF:144.217.26.87"
+    #define DEFAULT_IP "144.217.26.87"
 #endif
 
 #ifndef DEFAULT_PORT
@@ -30,7 +30,7 @@ void setupIP(char *ip, short *port, size_t ip_n) {
     switch(buffer[0]) {
         case 'Y':
         case 'y':
-            printf("Enter IP (IPv4 must be prefixed with ::FFFF:): ");
+            printf("Enter IP: ");
             fgets(ip, ip_n - 1, stdin);
             misc_trimlf(ip);
             printf("Enter Port (7070 by default): ");
